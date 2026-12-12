@@ -234,8 +234,3 @@ If you use or reference this work, please cite the project report:
 }
 ```
 
----
-
-\<p align="center">
-&#x20; \<strong>Exploring efficient and transferable AI for low-resource languages.\</strong>
-\</p>
