@@ -59,7 +59,9 @@ We evaluate four families of approaches:
 | Concatenation fusion | MuLAD                           |               \~1.4M |
 
 The approaches are evaluated using the same dataset partition and evaluation protocol.
+### Experimental Pipeline
 
+![Experimental Pipeline](Report/figures/fig_pipeline.png)
 ## Dataset: MIMOSA
 
 We use the **MIMOSA dataset**, consisting of 4,848 Bengali memes annotated for target-aware aggression detection.
